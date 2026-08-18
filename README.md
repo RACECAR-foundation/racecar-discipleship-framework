@@ -1,15 +1,23 @@
-# The Twelve — Racecar Disciple Framework
+```
+   ___ _          _       _           _     _           ___                                            _    
+   /   (_)___  ___(_)_ __ | | ___  ___| |__ (_)_ __     / __\ __ __ _ _ __ ___   _____      _____  _ __| | __
+  / /\ / / __|/ __| | '_ \| |/ _ \/ __| '_ \| | '_ \   / _\| '__/ _` | '_ ` _ \ / _ \ \ /\ / / _ \| '__| |/ /
+ / /_//| \__ \ (__| | |_) | |  __/\__ \ | | | | |_) | / /  | | | (_| | | | | | |  __/\ V  V / (_) | |  |   < 
+/___,' |_|___/\___|_| .__/|_|\___||___/_| |_|_| .__/  \/   |_|  \__,_|_| |_| |_|\___| \_/\_/ \___/|_|  |_|\_\
+                    |_|                       |_|
+```
 
-> A creative reskin of Superteam, rebuilt from the disciples up.
-> **Status: exploration only, publicly readable.** Nothing here is wired into a Claude Code session — no `~/.claude` changes, no routing, no hooks. It's a lore bible and a set of persona docs, now on git and open for anyone to read, react to, and reuse.
+**Welcome.** This repo is twelve character studies — one for each of Jesus's disciples — written to double as personas for a team of AI agents, plus the reasoning for why that's a sensible thing to build in the first place.
 
-## The idea
+*Status: exploration only, publicly readable. Nothing here is wired into a live Claude Code session — no `~/.claude` changes, no routing, no hooks.*
 
-Superteam names its agents after superheroes and quietly tags each one with a disciple ("Superman · Peter · The Bold Leader"). The disciple name is decoration on a role that was designed first.
+## Why this exists
 
-This framework flips that: **the disciple's actual story comes first, and the role is whatever falls out of it.** Not "which superhero sounds like a good architect" but "what was Philip actually like, and what would he be good at?"
+People have been giving shape and character to what they build for about as long as there's been a "build." Genesis opens with exactly that instinct: a God who creates by naming things into being, forms a person out of dust, and then hands the naming pen over — "whatever the man called each living creature, that was its name" (Genesis 2:19). Naming isn't a modern AI habit borrowed for a README. It's one of the oldest instincts on record, present at the first act of creation.
 
-That produces a different flavor than Superteam on purpose. Superheroes have powers — they're already complete, already capable. Disciples don't. They're ordinary people picked for a mission they're visibly not ready for, who get things wrong in the actual gospel text (Peter denies Jesus three times; Thomas won't believe without proof; James and John ask for the best seats; Judas steals from the money bag before he ever betrays anyone) and keep going anyway. If Superteam's spirit is *bold and unstoppable*, this framework's spirit is **called, not perfected** — competence built on faithfulness through failure, not on innate power.
+Steve runs a squad of AI agents, Superteam, and wanted them to feel like an actual team, not a stack of job titles wearing a comic-book skin. Superteam already gestured at this — each agent gets a superhero name and, quietly, a disciple tag underneath it ("Superman · Peter · The Bold Leader"). But the disciple was decoration on a role that got designed first: which hero sounds like a good architect, not who Philip actually was.
+
+This project flips that order. **The disciple's real story comes first, and the role is whatever falls out of it.** Twelve ordinary, unfinished people, called into a mission they were visibly not ready for, who get things wrong on the page — Peter denies Jesus three times, Thomas won't believe without proof, James and John ask for the best seats, Judas steals from the money bag before he ever betrays anyone — and keep going anyway. Superheroes are already complete. Disciples aren't. If Superteam's spirit is *bold and unstoppable*, this framework's spirit is **called, not perfected** — competence built on faithfulness through failure, not on innate power.
 
 Whether that makes for a *better* working framework or just a more honest one is an open question — see [Open Questions](#open-questions-for-steve) below.
 
