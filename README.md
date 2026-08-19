@@ -1,3 +1,10 @@
+> **1 Corinthians 15:3-5 NIV**
+> [3] For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, [4] that he was buried, that he was raised on the third day according to the Scriptures, [5] and that he appeared to Cephas, and then to the Twelve.
+>
+> https://bible.com/bible/111/1co.15.3-5.NIV
+
+---
+
 ```
    ___ _          _       _           _     _           ___                                            _    
    /   (_)___  ___(_)_ __ | | ___  ___| |__ (_)_ __     / __\ __ __ _ _ __ ___   _____      _____  _ __| | __
