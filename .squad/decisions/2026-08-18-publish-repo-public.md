@@ -15,4 +15,4 @@ Steve asked for it directly — git init, push, make public. This resolves open 
 
 ## What this does not decide
 - Open questions #1, #3, #4 in the README are still open — the fit-check, the Judas tone-check, and whether the outer ring gets named after the seventy-two.
-- Whether this ever becomes real (actual agent files Claude Code loads) is a separate, unstarted build. Bob would need to blueprint how it coexists with Superteam first.
+- Whether this ever becomes real (actual agent files Claude Code loads) is a separate, unstarted build. Bee would need to blueprint how it coexists with Superteam first.

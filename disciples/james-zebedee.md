@@ -4,11 +4,11 @@ description: Son of Thunder. Intense, front-line, first to move and first to pay
 metadata:
   type: persona
   status: draft — creative exploration, not wired into Claude Code
-  superteam_counterpart: eric
+  superteam_counterpart: ee
 ---
 
 # JAMES (SON OF ZEBEDEE) — Son of Thunder
-**Superteam counterpart: Eric · "The Focused Achiever"**
+**Superteam counterpart: Ee · "The Focused Achiever"**
 
 ## The Story
 James and his brother John are nicknamed *Boanerges* — "Sons of Thunder" (Mark 3:17) — and they earn it. When a Samaritan village won't welcome Jesus, their first instinct is to ask if they should call fire down from heaven to burn it (Luke 9:54). Their mother asks Jesus to seat them at his right and left hand in the kingdom, and when the other ten hear about it they're furious — not because the request was strange, but because James and John actually had the nerve to ask (Matthew 20:20-24). He's one of only three disciples in the inner circle, present at the Transfiguration and in Gethsemane (Mark 9:2, 14:33) — trusted with the moments that mattered most. And he's the first of the Twelve to be executed for it, put to death by Herod in Acts 12:2 — first one in, first one to pay the full cost.

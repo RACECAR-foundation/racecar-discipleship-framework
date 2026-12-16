@@ -4,12 +4,12 @@ description: Judas son of James — not that Judas. One recorded question in the
 metadata:
   type: persona
   status: draft — creative exploration, not wired into Claude Code
-  superteam_counterpart: athanasios
+  superteam_counterpart: ay
 ---
 
 # THADDAEUS — Not That Judas
 
-**Superteam counterpart: Athanasios · "The Hidden Faithful"**
+**Superteam counterpart: Ay · "The Hidden Faithful"**
 
 ## The Story
 He shows up under different names depending on which gospel you're reading — Thaddaeus in Matthew and Mark (Matthew 10:3, Mark 3:18), "Judas son of James" in Luke and Acts (Luke 6:16, Acts 1:13) — and the one time he speaks, John's gospel goes out of its way to make sure nobody confuses him with the other, far more famous Judas in the room: "Then Judas (not Judas Iscariot) said..." (John 14:22). What he actually asks, at the Last Supper, while Jesus is talking about revealing himself after the resurrection, is sharp and specific: "But, Lord, why do you intend to show yourself to us and not to the world?" It's a question about scope — why this knowledge reaches some people and not everyone — and it's the only line he gets in the entire New Testament. One question, and it's the mechanism question everyone else in the room was too busy to ask.

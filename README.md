@@ -44,7 +44,7 @@ Both got a styled pass — [**The Formation**](https://claude.ai/code/artifact/1
 
 Most role assignments landed in the same place Superteam already had them (Thomas was always going to be QA — "unless I see the nail marks" *is* an acceptance test). A few didn't move because there was nowhere better for them to go. The value-add here isn't a reshuffle, it's depth: every "superpower" now traces to a specific verse instead of a vibe.
 
-**Left out of the Twelve on purpose:** Eric's pod (Atlas, Diesel, Orbit, Pixel) and the cloud specialists (Mic, Amos, George) aren't disciple-branded here. The twelve is a complete, closed set in the text — bolting extra names onto it dilutes the thing that makes it work. If this ever goes further, the natural move is naming that outer ring after [the seventy-two](https://www.biblegateway.com/passage/?search=Luke+10) Jesus sent out beyond the Twelve, not stretching the Twelve to fit nineteen jobs.
+**Left out of the Twelve on purpose:** Ee's pod (Atlas, Diesel, Orbit, Pixel) and the cloud specialists (Mic, Amos, George) aren't disciple-branded here. The twelve is a complete, closed set in the text — bolting extra names onto it dilutes the thing that makes it work. If this ever goes further, the natural move is naming that outer ring after [the seventy-two](https://www.biblegateway.com/passage/?search=Luke+10) Jesus sent out beyond the Twelve, not stretching the Twelve to fit nineteen jobs.
 
 ## What this is not (yet)
 
@@ -54,8 +54,8 @@ Most role assignments landed in the same place Superteam already had them (Thoma
 ## Open questions for Steve
 
 1. **Read the twelve and see if the fit lands** — does Peter-as-lead, Judas-as-red-team, Thomas-as-QA etc. feel right once you see the actual story behind it, or does anything feel forced?
-2. ~~Does this stay a reading exercise, or become real?~~ **Answered:** it's public now — reading exercise first, and open for anyone to react to. Wiring it into an actual Claude Code config is still a separate, unstarted build; Bob would need to blueprint how it coexists with Superteam without the two colliding.
+2. ~~Does this stay a reading exercise, or become real?~~ **Answered:** it's public now — reading exercise first, and open for anyone to react to. Wiring it into an actual Claude Code config is still a separate, unstarted build; Bee would need to blueprint how it coexists with Superteam without the two colliding.
 3. **Tone check** — a few of these (Judas especially) lean into uncomfortable material because the source material is uncomfortable. Worth a read to confirm that's landing as intended and not as something else.
-4. **The outer ring** — worth naming Eric's pod / the cloud specialists after the seventy-two at all, or leave them functional-only?
+4. **The outer ring** — worth naming Ee's pod / the cloud specialists after the seventy-two at all, or leave them functional-only?
 
 Nothing below this line assumes an answer to any of the above — it's all safe to read, easy to throw away.
